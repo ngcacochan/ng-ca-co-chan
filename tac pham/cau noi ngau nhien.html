@@ -1,0 +1,173 @@
+<!doctype html>
+<meta charset="unicode">
+<html>
+    <body>
+        <div>
+            <p id="tieude">✨web co nhung cau noi ngau nhien✨</p>
+            <button onclick="caunoi()">bam</button>
+        </div>
+    </body>
+</html>
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        background-image: url('https://static.vecteezy.com/system/resources/thumbnails/066/657/911/small/pastel-cloud-frame-with-cartoon-style-perfect-for-children-and-celebrations-vector.jpg');
+        align-items: center;
+        margin-top: 300px;
+        background-repeat: no-repeat;
+        background-size: 1920px;
+    }
+    p {
+        display: inline-block;
+        text-align: center;
+        font-family: comic sans ms;
+        font-size: 40px;
+    }
+    p span {
+        display: inline-block;
+        animation: chu 1s infinite;
+        white-space: pre;
+    }
+    div {
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(93, 146, 153);
+        align-items: center;
+        width: 740px;
+        height: 200px;
+        border-radius: 40px;
+    }
+    #khung {
+        display: inline-block;
+        width: auto;
+        height: auto;
+        background: none;
+        animation: khunghienra 0.5s forwards;
+        text-align: right;
+        margin: 35px;
+    }
+    #cau {
+        background: none;
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 0px;
+        animation: chuhienra 0.5s forwards;
+        max-width: 1500px;
+        text-align: left;
+    }
+    #tg{
+        background: none;
+        animation: chuhienra 0.5s forwards;
+        margin-right: 40px;
+        margin-top: 0px;
+    }
+    button {
+        font-family: comic sans ms;
+        font-size: 20px;
+        background-color: rgb(255,192,203);
+        border-style: none;
+        border-radius: 10px;
+        transition: all 0.2s cubic-bezier(.02,.96,.4,1.03);
+        cursor: pointer;
+        width: 100px;
+        height: 35px;
+        color: rgb(116, 109, 145);
+    }
+    button:hover {
+        transform: scale(1.3);
+    }
+    button:active {
+        background-color: rgb(255, 133, 154);
+    }
+    @keyframes chu {
+        0% {
+            transform: translatey(0px);
+        }
+        50% {
+            transform: translatey(-2px);
+        }
+        100% {
+            transform: translatey(2px);
+        }
+    }
+    @keyframes khunghienra {
+        from {
+            background: none;
+        }
+        to {
+            background-color: rgb(93, 146, 153);
+        }
+    }
+    @keyframes chuhienra {
+        from {
+            color: rgba(0, 0, 0, 0);
+        }
+        to {
+            color: rgb(251,213,168);
+        }
+    }
+    /*@keyframes tieude {
+        from {
+            background-color: rgb(93, 146, 153);
+        }
+        to {
+            background-color: rgb(152, 243, 255);
+        }
+    }*/
+</style>
+<script>
+    let mau=['rgb(191, 236, 255)','rgb(205, 193, 255)','rgb(255, 246, 227)','rgb(255, 204, 234)'];
+    let a=document.querySelector('#tieude');
+    let chu=a.textContent.split('');
+    let caccau=[
+        "People get built different. We don’t have to figure it out. We just have to respect it.tg:Princess Bubblegum",
+        'All it takes is little faith and trust.tg:Peter Pan',
+        'Oh yes, the past can hurt. But, you can either run from it or learn from it.tg:Rafiki',
+        'Sucking at something is the first step to becoming sorta good at something.tg:Jake',
+        'Not everyone can become a great artist, but a great artist can come from anywhere.tg:Anton Ego',
+        'Some people are worth melting for.tg:Olaf',
+        'There is no secret ingredient. It’s just you.tg:Po',
+        'Your mind is like water. When it is agitated it becomes difficult to see, but when you let it settle; the answer becomes clear.tg:Oogway',
+        'Anything is possible when you have inner peace.tg:Master Shifu',
+        "Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present.tg:Oogway",
+        'Sometimes we have to go deep inside ourselves to solve our problems.tg:Patrick Star',
+        "Any idea is a good idea. Except the not-happy ones. Those you push down deep inside where you'll never, ever, ever, EVER find them!tg:Unikitty",
+        "That's not who you are, that's just how you feel right now.tg:Gumball"
+    ]
+    a.innerHTML=''
+    for (i=0;i<chu.length;i++) {
+        let c=Math.floor(Math.random()*mau.length)
+        let b=document.createElement('span');
+        b.textContent=chu[i];
+        b.style.animationDelay=`${i*0.06}s`;
+        b.style.color=mau[c];
+        a.appendChild(b);
+    }
+    function caunoi() {
+        let d=Math.floor(Math.random()*caccau.length);
+        let khung=document.querySelector('#khung')
+        let cau=document.querySelector('#cau')
+        let tg=document.querySelector('#tg')
+        if (!khung){
+            khung=document.createElement('div')
+            khung.setAttribute('id','khung')
+            document.querySelector('#khung');
+        }
+        if (!cau){
+            cau=document.createElement('p')
+            cau.setAttribute('id','cau')
+            khung.appendChild(cau)
+            khung.appendChild(document.createElement('br'))
+        }
+        if (!tg) {
+            tg=document.createElement('p')
+            tg.setAttribute('id','tg')
+            khung.appendChild(tg)
+        }
+        e=caccau[d].split('tg:')
+        cau.textContent=e[0];
+        tg.textContent=('- '+e[1]+' -');
+        document.body.appendChild(khung)
+    }
+</script>

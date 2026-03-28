@@ -1,0 +1,47 @@
+body {
+    margin: 0px;
+    display: flex;
+    background-color: rgb(167, 204, 253);
+    flex-direction: column;
+    align-items: center;
+}
+.ui {
+    position: fixed;
+    display: flex;
+    margin: 0px;
+    width: 100vw;
+    height: 120px;
+    background-color: rgba(135, 164, 201, 0.9);
+    font-size: 40px;
+    margin-bottom: 20px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+#x {
+    color: rgb(253, 154, 171);
+    display: inline-block;
+    position: absolute;
+    font-family: comic sans ms;
+    width: 60px;
+    height: 60px;
+    top: 25%;
+    right: 30px;
+    border-radius: 50%;
+    background-color: rgba(73, 73, 73, 0.3);
+    text-decoration: none;
+    text-align: center;
+}
+.anh {
+    margin-top: 10%;
+    width: 600px;
+    height: 600px;
+    background-image: url(avt.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#x:visited{
+    color: rgb(253, 154, 171);
+}
+#x:hover{
+    transform: scale(1.03);
+}

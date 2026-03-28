@@ -1,0 +1,64 @@
+<!--file nhap tuoi r in ra tuoi-->
+<!doctype html>
+<meta charset="unicode">
+<html>
+<body>
+    <fieldset>
+        <p>
+            ✨ web tinh tuoi cua ban ✨
+        </p>
+        <form>
+            <label for="tuoi" id="tieude">nhap tuoi cua ban</label>
+            <input id="tuoi" type="text">
+            <button onclick="tinh()">tuoi toi la</button>
+        </form>
+    </fieldset>
+</body>
+<style>
+    body {
+        /*background-color: rgb(255,192,203);*/
+        background-image: url('https://img.freepik.com/premium-vector/cute-kawaii-pink-gradient-cartoon-background-design-with-balloon-clouds_1021635-275.jpg');
+        background-repeat: no-repeat;
+        background-size: 1920px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 300px;
+        }
+    p {
+        text-align: center;
+        font-size: 30px;
+        font-weight: bold;
+        font-family: comic sans ms;
+        margin: 5px;
+        
+        
+    }
+    form{
+        text-align: center;
+        font-family: comic sans ms;
+        font-size: 20px;
+    }
+    fieldset{
+        background-color: rgb(248, 247, 198);
+        border: none;
+        padding: 30px;
+        border-radius: 30px;
+        width: 450px;
+    }
+</style>
+<script>
+    function tinh() {
+        let tuoi=document.getElementById("tuoi").value
+        if (!isNaN(tuoi) && tuoi!='' && tuoi>=1) {
+            alert('tuoi cua ban la '+ tuoi);
+        }
+        else if (tuoi=='') {
+            alert('dien tuoi cua ban');
+        }
+        else {
+            alert('day ko phai tuoi')
+        }
+        }
+</script>
+</html>

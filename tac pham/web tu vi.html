@@ -1,0 +1,137 @@
+<!doctype html>
+<meta charset="unicode">
+<html>
+<body>
+    <fieldset>
+        <p>
+            ✨ web xem cung hoang dao cua ban ✨
+        </p>
+        <form>
+            <label for="ngay">ngay sinh</label>
+            <select id="ngay">
+                <option value=1>1</option>
+                <option value=2>2</option>
+                <option value=3>3</option>
+                <option value=4>4</option>
+                <option value=5>5</option>
+                <option value=6>6</option>
+                <option value=7>7</option>
+                <option value=8>8</option>
+                <option value=9>9</option>
+                <option value=10>10</option>
+                <option value=11>11</option>
+                <option value=12>12</option>
+                <option value=13>13</option>
+                <option value=14>14</option>
+                <option value=15>15</option>
+                <option value=16>16</option>
+                <option value=17>17</option>
+                <option value=18>18</option>
+                <option value=19>19</option>
+                <option value=20>20</option>
+                <option value=21>21</option>
+                <option value=22>22</option>
+                <option value=23>23</option>
+                <option value=24>24</option>
+                <option value=25>25</option>
+                <option value=26>26</option>
+                <option value=27>27</option>
+                <option value=28>28</option>
+                <option value=29>29</option>
+                <option value=30>30</option>
+                <option value=31>31</option>
+            </select>
+            <label for="thang">thang sinh</label>
+            <select id="thang">
+                <option value=1>1</option>
+                <option value=2>2</option>
+                <option value=3>3</option>
+                <option value=4>4</option>
+                <option value=5>5</option>
+                <option value=6>6</option>
+                <option value=7>7</option>
+                <option value=8>8</option>
+                <option value=9>9</option>
+                <option value=10>10</option>
+                <option value=11>11</option>
+                <option value=12>12</option>
+            </select>
+            <br>
+            <button onclick="tinh()">cung toi la</button>
+        </form>
+    </fieldset>
+</body>
+<style>
+    body {
+        /*background-color: rgb(255,192,203);*/
+        background-image: url('https://img.freepik.com/premium-photo/cartoon-illustration-night-sky-with-stars-clouds_662214-543315.jpg');
+        background-repeat: no-repeat;
+        background-size: 1920px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 320px;
+        }
+    p {
+        text-align: center;
+        font-size: 30px;
+        font-weight: bold;
+        font-family: comic sans ms;
+        margin: 5px;
+    }
+    form{
+        text-align: center;
+        font-family: comic sans ms;
+        font-size: 20px;
+    }
+    fieldset{
+        background-color: rgb(207, 198, 248);
+        border: none;
+        padding: 30px;
+        border-radius: 30px;
+        width: 700px;
+    }
+</style>
+<script>
+    function tinh() {
+        let ngay=document.getElementById('ngay').value;
+        let thang=document.getElementById('thang').value;
+        if ((ngay>=22 && thang==12) || (ngay<=19 && thang==1)) {
+            alert('ma ket');
+        }
+        else if ((ngay>=20 && thang==1) || (ngay<=18 && thang==2)) {
+            alert('bao binh');
+        }
+        else if ((ngay>=19 && thang==2) || (ngay<=20 && thang==3)) {
+            alert('song ngu');
+        }
+        else if ((ngay>=21 && thang==3) || (ngay<=19 && thang==4)) {
+            alert('bach duong');
+        }
+        else if ((ngay>=20 && thang==4) || (ngay<=20 && thang==5)) {
+            alert('kim nguu');
+        }
+        else if ((ngay>=21 && thang==5) || (ngay<=21 && thang==6)) {
+            alert('song tu');
+        }
+        else if ((ngay>=22 && thang==6) || (ngay<=22 && thang==7)) {
+            alert('cu giai');
+        }
+        else if ((ngay>=23 && thang==7) || (ngay<=22 && thang==8)) {
+            alert('su tu');
+        }
+        else if ((ngay>=23 && thang==8) || (ngay<=22 && thang==9)) {
+            alert('xu nu');
+        }
+        else if ((ngay>=23 && thang==9) || (ngay<=22 && thang==10)) {
+            alert('thien binh');
+        }
+        else if ((ngay>=23 && thang==10) || (ngay<=21 && thang==11)) {
+            alert('bo cap');
+        }
+        else if ((ngay>=22 && thang==11) || (ngay<=21 && thang==12)) {
+            alert('nhan ma');
+        }
+        }
+</script>
+</html>
